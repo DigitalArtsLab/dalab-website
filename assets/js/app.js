@@ -10,12 +10,15 @@
     ));
 
     // ---------- Admin password ----------
-    // SHA-256 hash of the admin password (so the password itself is not readable here).
-    // Default password: "dalab2026" - CHANGE IT: run this in the browser console with
-    // your new password, then paste the printed hash here:
+    // Only the SHA-256 hash lives here - never write the password itself into
+    // this file, the README, or anything else in this public repo (old
+    // versions stay readable in the Git history forever).
+    // To change the password: run this in the browser console with the new
+    // password, then replace the hash below and bump the ?v= versions in
+    // index.html:
     //   crypto.subtle.digest('SHA-256', new TextEncoder().encode('NEUES-PASSWORT'))
     //     .then(b => console.log([...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('')))
-    const ADMIN_HASH = 'ff13ea153382f651ca7eca29cdb6f7de1f2996aee4906bf1bb168345f368b117';
+    const ADMIN_HASH = 'b41689afc6750644aa0c2a3e099dcb9f91f3f2d005aa57b9e07730d5e0ac277d';
     const AUTH_KEY = 'dalab_admin_ok';
 
     async function sha256Hex(str) {
