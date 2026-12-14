@@ -247,7 +247,7 @@ erfordert Code:
 | Team | 8 von 10 Personen ohne E-Mail und Biografie; Jürgen Haglers Bio ist noch der Platzhalter „Bio“ |
 | Team | Pure-/Google-Scholar-Links sind bei allen noch leer (optionale Felder im Personen-Formular) |
 
-Bereits erledigt und geprüft: alle 5 Projekte und 43 Publikationen
+Bereits erledigt und geprüft: alle 5 Projekte und 47 Publikationen
 2021–2026 sind eingepflegt (DOIs gegen Crossref verifiziert), News und Team
 sind aktuell.
 
